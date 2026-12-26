@@ -38,8 +38,9 @@ A Full Adder is a combinational logic circuit that adds three 1-bit binary input
 
 ```text
 Full-Adder/
-├── full_adder.v
-├── full_adder_tb.v
+├── FULL ADDER/
+│   ├── full_adder.v
+│   └── full_adder_tb.v
 └── README.md
 ```
 
@@ -51,9 +52,10 @@ Full-Adder/
 
 ## ▶️ How to Simulate
 
-Compile the Verilog design and testbench:
+Go to the code folder and compile the design and testbench:
 
 ```bash
+cd "FULL ADDER"
 iverilog -o full_adder_sim full_adder.v full_adder_tb.v
 ```
 
@@ -77,4 +79,3 @@ gtkwave tb.vcd
 
 ## 👨‍💻 Author
 Vaibhav
-
